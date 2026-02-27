@@ -1,203 +1,100 @@
 {
   "policy": {
-    "policy_id": "dd1f2974-af7e-4caf-8105-2b093416d8f0",
+    "policy_id": "ff7ea1f2-86a4-4f25-a1e9-88c9b9d6f4a2",
     "scheme_type": "individual",
-    "created_at": "2017-10-05T18:40:47.831Z",
+    "created_at": "2021-10-06T09:42:07.125Z",
     "created_by": {
-      "type": "user",
-      "id": "00000000-0000-0000-0000-000000000001"
+      "type": "api_key",
+      "id": "769e659c-3ecf-4654-b53e-54c49307a5ba",
+      "owner_id": "a443fced-1c7a-4495-bb42-1579ced95b53"
     },
-    "policy_number": "1HFCT1CDBJ",
-    "policyholder_id": "bf1ada91-eecb-4f47-9bfa-1258bb1e0055",
-    "package_name": "Example package name",
-    "sum_assured": 1199900,
-    "base_premium": 50000,
-    "monthly_premium": 50000,
-    "billing_amount": 50000,
+    "policy_number": "E67F2247C6",
+    "policyholder_id": "03b9b12b-c2f8-418b-b458-511ffc2b89fa",
+    "package_name": "Dino protection",
+    "sum_assured": 400000000,
+    "base_premium": 141800,
+    "monthly_premium": 141800,
+    "billing_amount": 141800,
     "billing_frequency": "monthly",
+    "billing_month": null,
     "billing_day": 1,
-    "next_billing_date": "2025-01-01T00:00:00.000Z",
-    "start_date": "2020-09-18T12:46:58.831Z",
-    "end_date": "2050-10-05T18:40:47.831Z",
+    "next_billing_date": "2021-11-01T00:00:00.000Z",
+    "start_date": "2021-10-07T00:00:00.000Z",
+    "end_date": "2022-10-31T23:59:59.999Z",
     "cancelled_at": null,
     "reason_cancelled": null,
     "app_data": null,
     "module": {
-      "type": "example_module_type",
-      "key": "value"
+      "age": 20,
+      "type": "testing_dinosure_ignatius",
+      "smoker": true,
+      "cover_amount": 400000000,
+      "premium_breakdown": {
+        "risk_premium": 140000,
+        "extraction_benefit_premium": 500,
+        "fence_repair_benefit_premium": 1000,
+        "early_warning_network_benefit_premium": 300
+      },
+      "extraction_benefit": true,
+      "cardio_fitness_level": "couch potato",
+      "fence_repair_benefit": true,
+      "early_warning_network_benefit": true
     },
-    "product_module_id": "ae2012f6-964f-4456-b90e-afb25aa99b54",
-    "product_module_definition_id": "02e3d37d-05b7-4b88-9c64-e40766e64217",
-    "beneficiaries": [
-      {
-        "beneficiary_id": "dac0da11-cf95-47f5-af07-b45ecf546baa",
-        "policyholder_id": "e3ea736e-fb3e-4628-90d2-72eae2772c25",
-        "first_name": "Bachman",
-        "last_name": "Erlich",
-        "id": {
-          "type": "id",
-          "number": "6801015800084",
-          "country": "ZA"
-        },
-        "date_of_birth": "1994-10-07",
-        "percentage": 90,
-        "email": "erlich@aviato.com",
-        "relationship": "policyholder"
-      }
-    ],
-    "current_version": 1,
-    "schedule_file_id": "e7914a84-2a43-11e9-aba7-3b100b403d3d",
-    "policy_schedule_uri": "https://sandbox.rootplatform.com/v1/insurance/policies/dd1f2974-af7e-4caf-8105-2b093416d8f0/schedule/schedule_latest.pdf",
-    "schedule_versions": [
-      {
-        "version": 1,
-        "created_at": "2017-10-05T18:40:47.831Z"
-      }
-    ],
-    "terms_file_id": "68c8b6e6-f484-11ed-a05b-0242ac120003",
-    "terms_uri": "https://sandbox.rootplatform.com/v1/insurance/policies/dd1f2974-af7e-4caf-8105-2b093416d8f0/terms/terms.pdf",
-    "supplementary_terms_files": [],
-    "policy_welcome_letter_file_id": "528e1f96-bc2c-4cc7-ba1a-b07692f17f20",
-    "policy_welcome_letter_uri": "https://sandbox.rootplatform.com/v1/insurance/policies/dd1f2974-af7e-4caf-8105-2b093416d8f0/welcome-letter/welcome_letter.pdf",
-    "policy_certificate_file_id": "272ee81d-2638-438e-9d58-d296992252db",
-    "policy_certificate_uri": "https://sandbox.rootplatform.com/v1/insurance/policies/dd1f2974-af7e-4caf-8105-2b093416d8f0/certificate/certificate.pdf",
-    "policy_anniversary_file_id": "7e6d32c4-f484-11ed-a05b-0242ac120003",
-    "policy_anniversary_uri": "https://sandbox.rootplatform.com/v1/insurance/policies/dd1f2974-af7e-4caf-8105-2b093416d8f0/anniversary-letter/anniversary.pdf",
+    "product_module_id": "c75948b5-40f4-4565-892c-b077a8d2d80a",
+    "product_module_definition_id": "8bc55861-f2d5-459b-9e44-f7b11f727f57",
+    "beneficiaries": [],
+    "schedule_versions": [],
+    "current_version": null,
+    "terms_uri": "https://sandbox.rootplatform.com/v1/insurance/policies/ff7ea1f2-86a4-4f25-a1e9-88c9b9d6f4a2/terms/terms.pdf",
+    "policy_schedule_uri": "https://sandbox.rootplatform.com/v1/insurance/policies/ff7ea1f2-86a4-4f25-a1e9-88c9b9d6f4a2/schedule/schedule_latest.pdf",
     "claim_ids": [],
     "complaint_ids": [],
     "status": "active",
     "balance": 0,
-    "currency": "ZAR",
-    "payment_method_id": "0157b955-8ffd-4a14-8625-8b2787a1684c",
-    "status_updated_at": "2020-01-05T18:40:47.831Z",
-    "updated_at": "2020-01-05T18:40:47.831Z",
+    "currency": "GBP",
+    "status_updated_at": "2021-10-06T09:42:07.125Z",
+    "updated_at": "2021-10-06T09:42:07.165Z",
     "covered_people": [],
-    "charges": []
+    "application_id": "bda11101-be4b-4adb-b300-12934f5ab78e"
   },
   "policyholder": {
-    "policyholder_id": "bf1ada91-eecb-4f47-9bfa-1258bb1e0055",
+    "policyholder_id": "03b9b12b-c2f8-418b-b458-511ffc2b89fa",
     "type": "individual",
     "initials": "E",
     "first_name": "Erlich",
+    "middle_name": "Aviato",
     "last_name": "Bachman",
     "id": {
       "type": "id",
-      "number": "6801015800084",
-      "country": "ZA"
+      "number": "AB123456C",
+      "country": "GB"
     },
-    "email": "erlich@aviato.com",
-    "cellphone": "+27823048184",
+    "email": "erlich@example.com",
+    "cellphone": null,
     "phone_other": null,
-    "gender": "male",
-    "created_at": "2017-10-12T15:47:34.834Z",
+    "date_of_birth": "19980306",
+    "gender": "female",
+    "created_at": "2021-09-27T08:21:47.927Z",
     "app_data": {
-      "key": "value"
+      "company": "Aviato"
     },
     "policy_ids": [
-      "dd1f2974-af7e-4caf-8105-2b093416d8f0"
+      "30ab46b2-5f85-46cd-a9e4-d0416b256be8",
+      "ff7ea1f2-86a4-4f25-a1e9-88c9b9d6f4a2"
     ],
     "created_by": {
-      "type": "user",
-      "id": "00000000-0000-0000-0000-000000000001"
+      "type": "api_key",
+      "id": "769e659c-3ecf-4654-b53e-54c49307a5ba",
+      "ownerId": "a443fced-1c7a-4495-bb42-1579ced95b53"
     },
     "address": {
-      "line_1": "5230 Penfield Avenue",
+      "line_1": "20 Demo Street",
+      "line_2": null,
       "suburb": "Woodland Hills",
-      "city": "Los Angeles",
-      "country": "US",
-      "area_code": "CA 91364"
+      "city": "London",
+      "country": "GB",
+      "area_code": "1364"
     },
-    "updated_at": "2017-10-12T15:47:34.834Z"
-  },
-  "application": {
-    "application_id": "dd1f2974-af7e-4caf-8105-2b093416d8f0",
-    "policyholder_id": "bf1ada91-eecb-4f47-9bfa-1258bb1e0055",
-    "payment_method_id": "0157b955-8ffd-4a14-8625-8b2787a1684c",
-    "package_name": "Example package name",
-    "sum_assured": 1199900,
-    "monthly_premium": 50000,
-    "base_premium": 50000,
-    "module": {
-      "type": "example_module_type",
-      "key": "value"
-    },
-    "created_at": "2017-10-05T18:40:47.831Z",
-    "created_by": {
-      "type": "user",
-      "id": "00000000-0000-0000-0000-000000000001"
-    },
-    "currency": "ZAR",
-    "product_module_definition_id": "02e3d37d-05b7-4b88-9c64-e40766e64217",
-    "billing_frequency": "monthly",
-    "status": "pending",
-    "beneficiaries": [
-      {
-        "beneficiary_id": "dac0da11-cf95-47f5-af07-b45ecf546baa",
-        "policyholder_id": "e3ea736e-fb3e-4628-90d2-72eae2772c25",
-        "first_name": "Bachman",
-        "last_name": "Erlich",
-        "id": {
-          "type": "id",
-          "number": "6801015800084",
-          "country": "ZA"
-        },
-        "date_of_birth": "1994-10-07",
-        "percentage": 90,
-        "email": "erlich@aviato.com",
-        "relationship": "policyholder"
-      }
-    ]
-  },
-  "payment_method": {
-    "payment_method_id": "0157b955-8ffd-4a14-8625-8b2787a1684c",
-    "type": "debit_order",
-    "created_at": "2021-05-04T18:40:47.831Z",
-    "organization_id": "5b87186a-4215-46cd-9a43-b0150dc9818b",
-    "policyholder_id": "bf1ada91-eecb-4f47-9bfa-1258bb1e0055",
-    "policyholder": {
-      "policyholder_id": "bf1ada91-eecb-4f47-9bfa-1258bb1e0055",
-      "type": "individual",
-      "initials": "E",
-      "first_name": "Erlich",
-      "last_name": "Bachman",
-      "id": {
-        "type": "id",
-        "number": "6801015800084",
-        "country": "ZA"
-      },
-      "email": "erlich@aviato.com",
-      "cellphone": "+27823048184",
-      "phone_other": null,
-      "gender": "male",
-      "created_at": "2017-10-12T15:47:34.834Z",
-      "app_data": {
-        "key": "value"
-      },
-      "policy_ids": [
-        "dd1f2974-af7e-4caf-8105-2b093416d8f0"
-      ],
-      "created_by": {
-        "type": "user",
-        "id": "00000000-0000-0000-0000-000000000001"
-      },
-      "address": {
-        "line_1": "5230 Penfield Avenue",
-        "suburb": "Woodland Hills",
-        "city": "Los Angeles",
-        "country": "US",
-        "area_code": "CA 91364"
-      },
-      "updated_at": "2017-10-12T15:47:34.834Z"
-    },
-    "updated_at": "2021-05-04T18:40:47.831Z",
-    "bank_details": {
-      "account_holder": "E Bachman",
-      "bank": "absa",
-      "branch_code": "123456",
-      "account_number": "123456",
-      "account_type": "savings",
-      "banv_status": "verified",
-      "payment_method_id": "0157b955-8ffd-4a14-8625-8b2787a1684c"
-    }
+    "updated_at": "2021-10-06T09:42:07.200Z"
   }
 }
