@@ -228,5 +228,43 @@
       "key": "claim_details_divider",
       "type": "divider"
     }
+  },
+  {
+    "block": {
+      "key": "fence_repair_request_divider",
+      "type": "divider"
+    }
+  },
+  {
+    "block": {
+      "key": "fence_repair_request_heading",
+      "type": "heading",
+      "title": "Fence repair benefit"
+    }
+  },
+  {
+    "block": {
+      "key": "fence_repair_payout_request",
+      "type": "payout_request",
+      "payee": {
+        "type": "policyholder",
+        "amount": "1000000",
+        "percentage": 100,
+        "payment_details": {
+          "type": "eft",
+          "details": {
+            "bank_name": "{{ claim.policy.beneficiaries.0.payment_details.details.bank_name }}",
+            "branch_code": "{{ claim.policy.beneficiaries.0.payment_details.details.branch_code }}",
+            "account_type": "{{ claim.policy.beneficiaries.0.payment_details.details.account_type }}",
+            "account_number": "{{ claim.policy.beneficiaries.0.payment_details.details.account_number }}"
+          }
+        },
+        "policyholder_id": "{{ claim.policy.policyholder_id }}"
+      },
+      "title": "Fence repair payout request",
+      "amount": "1000000",
+      "description": "Fence repair payout to be actioned on approval of claim {{ claim.claim_number }}"
+    },
+    "disabled_if": "{{#ifEquals claim.approval_status 'approved'}}false{{else}}true{{/ifEquals}}"
   }
 ]

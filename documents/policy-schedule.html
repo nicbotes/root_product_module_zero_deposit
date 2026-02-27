@@ -167,11 +167,11 @@
         </div>
         <div class="one-three-split">
           <div>Total Sum Assured</div>
-          <div>{{ zarString policy.sum_assured }}</div>
+          <div>{{ formatCurrency policy.sum_assured policy.currency locale="en-GB" }}</div>
         </div>
         <div class="one-three-split">
           <div>Monthly Premium</div>
-          <div>{{ zarString policy.monthly_premium }}</div>
+          <div>{{ formatCurrency policy.monthly_premium policy.currency locale="en-GB" }}</div>
         </div>
         <div class="one-three-split">
           <div>Payment Frequency</div>
@@ -181,10 +181,37 @@
           </div>
         </div>
         <br /><br />
+        <!-- Premium breakdown -->
+        <p><strong>PREMIUM BREAKDOWN</strong></p>
+        <div class="one-three-split">
+          <div style="text-align: left;">Risk premium</div>
+          <div style="text-align: left;">
+            {{ formatCurrency policy.module.premium_breakdown.risk_premium policy.currency locale="en-GB" }}
+          </div>
+        </div>
+        <div class="one-three-split">
+          <div style="text-align: left;">Early warning network benefit</div>
+          <div style="text-align: left;">
+            {{#if policy.module.early_warning_network_benefit "===" true}}{{ formatCurrency policy.module.premium_breakdown.early_warning_network_benefit_premium policy.currency locale="en-GB" }}{{else}}N/A{{/if}}
+          </div>
+        </div>
+        <div class="one-three-split">
+          <div style="text-align: left;">Extraction benefit</div>
+          <div style="text-align: left;">
+            {{#if policy.module.extraction_benefit "===" true}}{{ formatCurrency policy.module.premium_breakdown.extraction_benefit_premium policy.currency locale="en-GB" }}{{else}}N/A{{/if}}
+          </div>
+        </div>
+        <div class="one-three-split">
+          <div style="text-align: left;">Fence repair benefit</div>
+          <div style="text-align: left;">
+            {{#if policy.module.fence_repair_benefit "===" true}}{{ formatCurrency policy.module.premium_breakdown.fence_repair_benefit_premium policy.currency locale="en-GB" }}{{else}}N/A{{/if}}
+          </div>
+        </div>
+        <br /><br />
         <!-- Claims process -->
         <p><strong>CLAIMS PROCESS</strong></p>
         <p>
-          Please make sure that you submit your claim within 90 days from the
+          Please make sure that you submit your claim within 120 days from the
           date of the occurrence of any event that could result in a claim
           against this policy. You can lodge a claim on our website or by
           calling us on 001-337-1337.

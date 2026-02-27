@@ -1,89 +1,78 @@
 [
   {
-    "key": "cover_option",
-    "type": "select",
-    "label": "Cover option *",
-    "options": [
-      {
-        "label": "Standard (R30 000)",
-        "value": "standard"
-      },
-      {
-        "label": "Premium (R50 000)",
-        "value": "premium"
-      }
-    ],
-    "outputPath": "cover_option",
+    "key": "cover_amount",
+    "type": "currency",
+    "label": "Cover amount *",
+    "outputPath": "cover_amount",
+    "props": {
+      "prefix": "£"
+    },
     "validators": [
+      { "validation": { "type": "required" } },
       {
         "validation": {
-          "type": "required"
+          "type": "greaterThanEqualsToCurrency",
+          "min": 10000000
+        }
+      },
+      {
+        "validation": {
+          "type": "lessThanEqualsToCurrency",
+          "max": 500000000
         }
       }
     ]
   },
   {
-    "key": "species",
-    "type": "select",
-    "label": "Species *",
-    "options": [
-      {
-        "label": "Dog",
-        "value": "dog"
-      },
-      {
-        "label": "Cat",
-        "value": "cat"
-      }
-    ],
-    "outputPath": "species",
-    "validators": [
-      {
-        "validation": {
-          "type": "required"
-        }
-      }
-    ]
-  },
-  {
-    "key": "birth_year",
+    "key": "age",
     "type": "number",
-    "label": "Birth year *",
-    "outputPath": "birth_year",
+    "label": "Age *",
+    "outputPath": "age",
     "validators": [
-      {
-        "validation": {
-          "type": "required"
-        }
-      }
+      { "validation": { "type": "required" } },
+      { "validation": { "type": "greaterThanEqualsToNumber", "min": 18 } },
+      { "validation": { "type": "lessThanEqualsToNumber", "max": 63 } }
     ]
   },
   {
-    "key": "high_risk_breed",
-    "type": "checkbox",
-    "label": "High risk breed *",
-    "outputPath": "high_risk_breed",
-    "validators": [
-      {
-        "validation": {
-          "type": "required"
-        }
-      }
+    "key": "cardio_fitness_level",
+    "type": "radio",
+    "label": "Cardio fitness level *",
+    "outputPath": "cardio_fitness_level",
+    "options": [
+      { "label": "Couch potato", "value": "couch potato" },
+      { "label": "Marathon runner", "value": "marathon runner" }
     ],
+    "validators": [
+      { "validation": { "type": "required" } }
+    ]
+  },
+  {
+    "key": "smoker",
+    "type": "checkbox",
+    "label": "Smoker",
+    "outputPath": "smoker",
     "defaultValue": false
   },
   {
-    "key": "sterilised",
+    "key": "early_warning_network_benefit",
     "type": "checkbox",
-    "label": "Sterilised *",
-    "outputPath": "sterilised",
-    "validators": [
-      {
-        "validation": {
-          "type": "required"
-        }
-      }
-    ],
+    "label": "Early warning network benefit",
+    "outputPath": "early_warning_network_benefit",
+    "defaultValue": false
+  },
+  {
+    "key": "extraction_benefit",
+    "type": "checkbox",
+    "label": "Extraction benefit",
+    "outputPath": "extraction_benefit",
+    "defaultValue": false
+  },
+  {
+    "key": "fence_repair_benefit",
+    "type": "checkbox",
+    "label": "Fence repair benefit",
+    "outputPath": "fence_repair_benefit",
     "defaultValue": false
   }
 ]
